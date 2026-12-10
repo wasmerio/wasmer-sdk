@@ -395,8 +395,8 @@ packages:
       yaml:
         optional: true
 
-  ws@8.21.1:
-    resolution: {integrity: sha512-+0NTnW77fFN/DjQi6k/Sq/Yvk4Sgajw7urW8V+asjXnRgDs9gyGkdb7EzgfhA4goXsRIZKE28fzIXBHEzhuiWw==}
+  ws@8.23.2:
+    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -430,7 +430,7 @@ snapshots:
       bufferutil: 4.1.0
       commander: 14.0.3
       ipaddr.js: 2.4.0
-      ws: 8.21.1(bufferutil@4.1.0)
+      ws: 8.23.2(bufferutil@4.1.0)
     transitivePeerDependencies:
       - utf-8-validate
 
@@ -664,6 +664,6 @@ snapshots:
       '@types/node': 26.1.2
       fsevents: 2.3.3
 
-  ws@8.21.1(bufferutil@4.1.0):
+  ws@8.23.2(bufferutil@4.1.0):
     optionalDependencies:
       bufferutil: 4.1.0
